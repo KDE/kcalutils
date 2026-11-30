@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kcalutils\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-18 00:50+0000\n"
-"PO-Revision-Date: 2026-05-29 13:53+0200\n"
+"PO-Revision-Date: 2026-11-29 11:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: src/incidenceformatter.cpp:75 src/incidenceformatter.cpp:149
 #, kde-format
@@ -706,7 +706,7 @@ msgstr "Грешка при зареждане"
 #, kde-format
 msgctxt "@item"
 msgid "Save Error"
-msgstr "Грешка при запис"
+msgstr "Грешка при запазването"
 
 #: src/stringify.cpp:151
 #, kde-format
